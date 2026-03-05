@@ -1,2 +1,2 @@
-# -
-我在GitHub上的第一个仓库
+git branch -M main
+git push -u origin main
